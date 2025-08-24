@@ -1,0 +1,30 @@
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation-name: box-animation;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+}
+@keyframes box-animation {
+  0% {
+    background-color: green;
+    transform: translateX(0%);
+  }
+  25% {
+    background-color: aqua;
+    transform: translateY(500px);
+  }
+  50% {
+    background-color: blue;
+    transform: translate(800px, 500px);
+  }
+  75% {
+    background-color: blueviolet;
+    transform: translateX(800px);
+  }
+  100% {
+    background-color: gold;
+    transform: translateY(3px);
+  }
+}
